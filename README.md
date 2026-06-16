@@ -1,70 +1,165 @@
-# Getting Started with Create React App
+<div align="center">
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+  <!-- Project Title -->
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white" alt="React 19"/>
+  <img src="https://img.shields.io/badge/MUI-v9-007FFF?logo=mui&logoColor=white" alt="MUI v9"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/status-active-success" alt="Status"/>
 
-## Available Scripts
+  <br/><br/>
 
-In the project directory, you can run:
+  <h1>✅ Todo App</h1>
+  <p><strong>A beautiful, modern task manager built with React 19 + Material-UI v9</strong></p>
 
-### `npm start`
+  <p>
+    <a href="#features">Features</a> •
+    <a href="#tech-stack">Tech Stack</a> •
+    <a href="#getting-started">Getting Started</a> •
+    <a href="#api-endpoints">API</a> •
+    <a href="#project-structure">Structure</a>
+  </p>
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+  <br/>
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+  <img src="https://placehold.co/800x450/6366f1/ffffff?text=Todo+App+Screenshot&font=montserrat" alt="App Screenshot" width="100%" style="border-radius:16px;"/>
 
-### `npm test`
+</div>
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## ✨ Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+| Feature | Description |
+|---------|-------------|
+| **📧 Email‑based sessions** | Set your email to load personal todos; sessions persist via localStorage |
+| **🌙 Dark / Light mode** | System‑aware toggle with animated glassmorphism UI |
+| **➕ CRUD tasks** | Add, edit (inline), complete, and delete tasks effortlessly |
+| **📊 Progress tracking** | Animated `LinearProgress` bar with real‑time completion stats |
+| **💾 Persistent storage** | Todos saved on a Node.js REST API with JSON file persistence |
+| **🎨 Glassmorphism design** | Frosted glass panels, gradient backdrops, smooth transitions |
+| **⌨️ Keyboard shortcuts** | `Enter` to add/save, `Escape` to cancel edits |
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Tech Stack
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+**Frontend** — [React 19](https://react.dev/) + [Material-UI v9](https://mui.com/) + [Emotion](https://emotion.sh/)
 
-### `npm run eject`
+**Backend** — [Node.js](https://nodejs.org/) (plain HTTP, no Express)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+**Testing** — [Jest](https://jestjs.io/) + [React Testing Library](https://testing-library.com/react)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🚀 Getting Started
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Prerequisites
 
-## Learn More
+- Node.js **≥ 18**
+- npm **≥ 9**
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 1. Install client dependencies
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+npm install
+```
 
-### Code Splitting
+### 2. Start the frontend (port 3000)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```bash
+npm start
+```
 
-### Analyzing the Bundle Size
+Opens [http://localhost:3000](http://localhost:3000) with hot‑reload.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### 3. Start the backend API (port 5000)
 
-### Making a Progressive Web App
+Open a second terminal:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+cd server
+npm install
+npm start
+```
 
-### Advanced Configuration
+The API serves on [http://localhost:5000](http://localhost:5000).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## 📡 API Endpoints
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| `GET` | `/api/todos` | List all todos (optional `?email=...` filter) |
+| `POST` | `/api/todos` | Create a new todo |
+| `PUT` | `/api/todos/:id` | Update a todo (text / completed) |
+| `DELETE` | `/api/todos/:id` | Delete a todo |
 
-### `npm run build` fails to minify
+CORS is open for local development (`Access-Control-Allow-Origin: *`).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## 📁 Project Structure
+
+```
+Todo-list/
+├── public/                  # Static assets
+├── src/                     # React frontend
+│   ├── App.js              # Main app component (state, API calls, UI)
+│   ├── App.test.js         # Client test suite
+│   ├── index.js            # Entry point + theme toggle logic
+│   ├── theme.js            # MUI theme (light/dark palettes, overrides)
+│   ├── index.css           # Global styles / keyframes
+│   └── reportWebVitals.js
+├── server/                  # Node.js REST API
+│   ├── server.js           # Server entry (CORS, routing)
+│   ├── controllers/        # Request handlers
+│   ├── models/             # In‑memory + JSON file persistence
+│   ├── routes/             # URL routing
+│   ├── utils/              # Logger, response helpers
+│   └── tests/              # Server test suite
+└── package.json            # Client dependencies & scripts
+```
+
+---
+
+## 📜 Available Scripts
+
+| Command | Description |
+|---------|-------------|
+| `npm start` | Run dev server (port 3000) |
+| `npm test` | Launch Jest in watch mode |
+| `npm run build` | Production build to `build/` |
+| `npx eslint src/**/*.js` | Lint frontend code |
+
+---
+
+## 🧪 Testing
+
+```bash
+# Run all client tests
+npm test
+
+# Run a specific test file
+npm test -- src/App.test.js
+
+# Run server tests
+cd server && npm test
+```
+
+---
+
+## 🎨 Theme Customization
+
+Edit [`src/theme.js`](src/theme.js) to tweak:
+
+- **Palette** — Primary (indigo), secondary (pink), backgrounds
+- **Border radius** — Default `16px`
+- **Typography** — `Inter` font family
+- **Component overrides** — Glass `Paper`, pill `Button`, hover effects
+
+Dark / light mode is persisted in `localStorage` under `themePreference`.
+
+---
+
+<div align="center">
+  <sub>Built with React 19 + MUI v9</sub>
+</div>
