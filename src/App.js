@@ -282,7 +282,9 @@ const toggleCompleted = (index, checked) => {
               component="div"
               sx={{
                 fontWeight: 800,
-                background: 'linear-gradient(135deg, #06234dff, #064077ff)',
+                background: isDark
+                  ? 'linear-gradient(135deg, #e0e7ff, #c7d2fe)'
+                  : 'linear-gradient(135deg, #06234dff, #064077ff)',
                 WebkitBackgroundClip: 'text',
                 WebkitTextFillColor: 'transparent',
                 lineHeight: 1.2,

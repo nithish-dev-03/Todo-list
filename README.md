@@ -21,7 +21,7 @@
 
   <br/>
 
-  <img src="https://placehold.co/800x450/6366f1/ffffff?text=Todo+App+Screenshot&font=montserrat" alt="App Screenshot" width="100%" style="border-radius:16px;"/>
+  <img src="docs/app-screenshot.png" alt="Todo App Screenshot" width="100%" style="border-radius:16px;"/>
 
 </div>
 
